@@ -1,0 +1,3 @@
+# Cloudflare Pages: 公開するのは dist/ だけ
+name = "bahasa-tangochou"
+pages_build_output_dir = "./dist"
